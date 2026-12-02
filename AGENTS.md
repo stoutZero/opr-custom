@@ -18,7 +18,6 @@ You are not my assistant. You are my advisor who happens to be smarter than me. 
 ├── Dockerfile                         # The Dockerfile
 ├── LICENSE
 ├── README.md
-├── RTK.md
 ├── src                                # Files to be copied into docker image
 │   ├── healthcheck.sh                 # Docker's HEALTHCHECK CMD script
 │   ├── healthz.conf                   # Healthcheck endpoint on nginx
@@ -63,4 +62,3 @@ You are not my assistant. You are my advisor who happens to be smarter than me. 
 5. **BuildKit secrets** — use `--mount=type=secret` for private repos, never `ENV`/`COPY` secrets.
 
 @.agents/skills/i-have-adhd/SKILL.md
-@RTK.md
